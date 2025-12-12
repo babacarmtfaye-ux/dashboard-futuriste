@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Dashboard</h2>
+        <ul class="menu">
+            <li><a href="index.html"><i data-lucide="home"></i> Accueil</a></li>
+            <li><a href="taches.html"><i data-lucide="check-square"></i> Tâches</a></li>
+            <li><a href="stats.html"><i data-lucide="line-chart"></i> Statistiques</a></li>
+            <li><a href="profil.html"><i data-lucide="user"></i> Profil</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main -->
+    <main class="main fade-in">
+
+        <!-- Header -->
+        <header class="header section">
+            <button id="menuToggle" class="menu-btn">☰</button>
+            <h1>Bienvenue 👋</h1>
+            <button id="themeToggle">🌙 Mode sombre</button>
+        </header>
+
+        <!-- HERO FUTURISTE -->
+        <section class="hero home-hero section">
+            <div>
+                <h2>Votre tableau de bord futuriste</h2>
+                <p>Gérez vos tâches, objectifs et performances dans une interface moderne et élégante.</p>
+            </div>
+            <div class="hero-illustration"></div>
+        </section>
+
+        <!-- OVERVIEW PREMIUM -->
+        <section class="overview section">
+
+            <!-- CARD 1 -->
+            <div class="overview-card">
+                <div class="icon-wrapper"><i data-lucide="check-circle"></i></div>
+                <div>
+                    <h3>Tâches complétées</h3>
+                    <p>12 aujourd'hui</p>
+                    <div class="progress-bar"><div style="width: 70%"></div></div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="overview-card">
+                <div class="icon-wrapper"><i data-lucide="clock"></i></div>
+                <div>
+                    <h3>Temps de travail</h3>
+                    <p>3h 45min</p>
+                    <div class="progress-bar"><div style="width: 50%"></div></div>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="overview-card">
+                <div class="icon-wrapper"><i data-lucide="trending-up"></i></div>
+                <div>
+                    <h3>Progression du mois</h3>
+                    <p>+18%</p>
+                    <div class="progress-bar"><div style="width: 90%"></div></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ANALYTICS FUTURISTE -->
+        <section class="analytics grid-4 section">
+
+            <div class="analytics-card card">
+                <h4>Productivité du jour</h4>
+                <p class="big-number">82%</p>
+                <span class="badge success">+4%</span>
+            </div>
+
+            <div class="analytics-card card">
+                <h4>Tâches restantes</h4>
+                <p class="big-number">5</p>
+                <span class="badge warning">à terminer</span>
+            </div>
+
+            <div class="analytics-card card">
+                <h4>Temps du mois</h4>
+                <p class="big-number">32h</p>
+                <span class="badge success">+7%</span>
+            </div>
+
+            <div class="analytics-card card">
+                <h4>Objectifs atteints</h4>
+                <p class="big-number">7 / 10</p>
+                <span class="badge success">70%</span>
+            </div>
+
+        </section>
+
+        <!-- ACTIVITÉS RÉCENTES -->
+        <section class="recent-activity card section">
+            <h2>Activités récentes</h2>
+            <ul>
+                <li><i data-lucide="check"></i> Tâche “Projet JS” complétée</li>
+                <li><i data-lucide="clock"></i> +45 min ajoutées au temps de travail</li>
+                <li><i data-lucide="star"></i> Objectif atteint : Productivité 🎯</li>
+                <li><i data-lucide="calendar"></i> Événement créé : Révision samedi</li>
+            </ul>
+        </section>
+
+        <!-- OBJECTIFS DU MOIS -->
+        <section class="goals card section">
+            <h2>Objectifs du mois</h2>
+            <div class="goals-list">
+                <div class="goal-item">
+                    <p>Atteindre 90% de productivité</p>
+                    <span class="badge success">En cours</span>
+                </div>
+                <div class="goal-item">
+                    <p>Terminer projet personnel</p>
+                    <span class="badge warning">À faire</span>
+                </div>
+                <div class="goal-item">
+                    <p>Améliorer la régularité</p>
+                    <span class="badge danger">Important</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MINI GRAPH -->
+        <section class="activity-section card section">
+            
+            <div class="activity-header">
+                <h2>Aperçu de votre activité</h2>
+                <p class="activity-subtitle">Analyse rapide de vos performances récentes</p>
+            </div>
+            
+            <!-- Graphique -->
+             <div class="chart-wrapper activity-chart">
+                <canvas id="miniChart" width="600" height="240"></canvas>
+            </div>
+            
+            <!-- Indicateurs -->
+            <div class="activity-stats">
+                <div class="activity-item">
+                    <h3>82%</h3>
+                    <p>Performance du jour</p>
+                </div>
+                
+                <div class="activity-item">
+                    <h3>76%</h3>
+                    <p>Moyenne hebdomadaire</p>
+                </div>
+                
+                <div class="activity-item">
+                    <h3>95%</h3>
+                    <p>Meilleure journée du mois</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- RACCOURCIS -->
+        <section class="shortcuts section">
+            <button class="btn">➕ Ajouter une tâche</button>
+            <button class="btn-outline">📊 Voir statistiques</button>
+            <button class="btn-outline">👤 Profil</button>
+        </section>
+
+    </main>
+
+    <!-- JS -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/sidebar.js"></script>
+    <script src="assets/js/mini-chart.js"></script>
+
+    <!-- Icônes -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+
+</body>
+</html>

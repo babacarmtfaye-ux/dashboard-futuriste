@@ -1,0 +1,18 @@
+.todo {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.todo input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#taskList li {
+    padding: 10px;
+    border-radius: 6px;
+    background: var(--card-bg);
+    margin-bottom: 10px;
+}

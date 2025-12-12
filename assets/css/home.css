@@ -1,0 +1,228 @@
+/* ===========================
+   HERO FUTURISTE
+=========================== */
+.home-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(74,144,226,0.3), rgba(106,177,255,0.2));
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Glow intérieur */
+.home-hero::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: -80px;
+    right: -80px;
+    background: radial-gradient(circle, rgba(80,150,255,0.6), transparent 70%);
+    filter: blur(50px);
+}
+
+.hero-illustration {
+    width: 160px;
+    height: 160px;
+    background: linear-gradient(135deg, var(--primary-light), var(--primary));
+    border-radius: 25px;
+    opacity: 0.7;
+    box-shadow: 0 8px 25px rgba(74,144,226,0.35);
+}
+
+/* ===========================
+   OVERVIEW FUTURISTE
+=========================== */
+.overview {
+    display: flex;
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.overview-card {
+    flex: 1;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.22);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: 0.35s ease;
+    transform: translateY(0);
+}
+
+/* Hover futuriste */
+.overview-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 55px rgba(0,0,0,0.35);
+    border-color: rgba(80,160,255,0.6);
+}
+
+/* Icône futuriste */
+.icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 18px;
+    background: rgba(80,150,255,0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 0 12px rgba(80,150,255,0.4);
+}
+
+.icon-wrapper i {
+    width: 34px;
+    height: 34px;
+    color: #7ebcff;
+}
+
+/* Progress futuriste */
+.progress-bar {
+    height: 8px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.15);
+}
+
+.progress-bar div {
+    height: 100%;
+    background: linear-gradient(90deg, #4A90E2, #6AB1FF);
+    box-shadow: 0 0 12px rgba(74,144,226,0.7);
+}
+
+/* ===========================
+    ANALYTICS FUTURISTE
+=========================== */
+.analytics {
+    margin: 35px 0;
+}
+
+.analytics-card {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 20px;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.analytics-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.35);
+    border-color: rgba(100,170,255,0.5);
+}
+
+.big-number {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: var(--primary-light);
+}
+
+/* ===========================
+   ACTIVITÉS RÉCENTES
+=========================== */
+.recent-activity {
+    background: rgba(255,255,255,0.12);
+    border-radius: 20px;
+    padding: 25px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.recent-activity li {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ===========================
+   GOALS FUTURISTES
+=========================== */
+.goals {
+    background: rgba(255,255,255,0.12);
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.22);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.goal-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ===========================
+   SHORTCUTS FUTURISTES
+=========================== */
+.shortcuts {
+    display: flex;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+/* Espacement global entre les sections */
+.section {
+    margin-bottom: 50px;
+}
+
+/* ===========================
+   ACTIVITY SECTION – futuriste
+=========================== */
+.activity-section {
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.22);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+.activity-header h2 {
+    margin-bottom: 4px;
+}
+
+.activity-subtitle {
+    opacity: 0.7;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Chart wider & centered */
+.activity-chart {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* Stats under chart */
+.activity-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.activity-item h3 {
+    font-size: 26px;
+    color: var(--primary-light);
+    margin-bottom: 4px;
+}
+
+.activity-item p {
+    opacity: 0.7;
+}

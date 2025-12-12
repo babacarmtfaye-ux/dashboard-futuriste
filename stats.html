@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistiques - Dashboard</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/stats.css">   
+    <link rel="stylesheet" href="assets/css/responsive.css"></head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Dashboard</h2>
+        <ul class="menu">
+            <li><a href="index.html"><i data-lucide="home"></i> Accueil</a></li>
+            <li><a href="taches.html"><i data-lucide="check-square"></i> Tâches</a></li>
+            <li><a href="stats.html"><i data-lucide="line-chart"></i> Statistiques</a></li>
+            <li><a href="profil.html"><i data-lucide="user"></i> Profil</a></li>
+        </ul>
+    </aside>
+
+    <!-- Contenu -->
+    <main class="main">
+
+        <header class="header">
+            <button id="menuToggle" class="menu-btn">☰</button>
+            <h1>Statistiques</h1>
+            <button id="themeToggle">🌙 Mode sombre</button>
+        </header>
+
+        <!-- CARTES KPI -->
+        <section class="stats-cards">
+            <div class="stat-card">
+                <h3>Performance globale</h3>
+                <p class="value">92%</p>
+                <p class="trend positive">▲ +8% ce mois</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Objectifs atteints</h3>
+                <p class="value">74%</p>
+                <p class="trend negative">▼ -3%</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Progression annuelle</h3>
+                <p class="value">+124 pts</p>
+                <p class="trend positive">▲ +12%</p>
+            </div>
+        </section>
+
+        <!-- GRAPH MENSUEL -->
+        <section class="chart-section">
+            <h2>Performance mensuelle</h2>
+            <div class="chart-wrapper">
+                <canvas id="chartCanvas" width="600" height="250"></canvas>
+            </div>
+        </section>
+
+        <!-- GRAPH TRIMESTRIEL -->
+        <section class="chart-section">
+            <h2>Performance trimestrielle</h2>
+            <div class="chart-wrapper">
+                <canvas id="chartBars" width="600" height="250"></canvas>
+            </div>
+        </section>
+
+        <!-- TABLEAU -->
+        <section class="stats-table">
+            <h2>Détails des performances</h2>
+
+            <table>
+                <tr>
+                    <th>Mois</th>
+                    <th>Score</th>
+                    <th>Progression</th>
+                </tr>
+
+                <tr>
+                    <td>Janvier</td>
+                    <td>45</td>
+                    <td class="positive">+5%</td>
+                </tr>
+
+                <tr>
+                    <td>Février</td>
+                    <td>60</td>
+                    <td class="positive">+8%</td>
+                </tr>
+
+                <tr>
+                    <td>Mars</td>
+                    <td>75</td>
+                    <td class="positive">+10%</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+    <!-- SCRIPTS -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/sidebar.js"></script>
+    <script src="assets/js/chart.js"></script>
+    <script src="assets/js/chart-bars.js"></script>
+    <script src="assets/js/app.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+</body>
+</html>

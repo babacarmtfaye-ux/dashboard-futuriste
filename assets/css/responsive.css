@@ -1,0 +1,11 @@
+@media (max-width: 768px) {
+    .main {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .overview,
+    .stats-cards {
+        flex-direction: column;
+    }
+}

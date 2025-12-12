@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tâches - Dashboard</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/todo.css">      <!-- seulement pour taches -->
+    <link rel="stylesheet" href="assets/css/responsive.css"></head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Dashboard</h2>
+        <ul class="menu">
+            <li><a href="index.html"><i data-lucide="home"></i> Accueil</a></li>
+            <li><a href="taches.html"><i data-lucide="check-square"></i> Tâches</a></li>
+            <li><a href="stats.html"><i data-lucide="line-chart"></i> Statistiques</a></li>
+            <li><a href="profil.html"><i data-lucide="user"></i> Profil</a></li>
+        </ul>
+    </aside>
+
+    <!-- Contenu -->
+    <main class="main">
+        <header class="header">
+            <button id="menuToggle" class="menu-btn">☰</button>
+            <h1>Gestion des tâches</h1>
+            <button id="themeToggle">🌙 Mode sombre</button>
+        </header>
+
+        <section class="todo-section">
+            <h2>Vos tâches</h2>
+
+            <div class="todo">
+                <input type="text" id="taskInput" placeholder="Ajouter une tâche...">
+                <button id="taskAddBtn">Ajouter</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/tasks.js"></script>
+    <script src="assets/js/sidebar.js"></script>
+    <script src="assets/js/app.js"></script>    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - Dashboard</title>
+
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/profile.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Dashboard</h2>
+        <ul class="menu">
+            <li><a href="index.html"><i data-lucide="home"></i> Accueil</a></li>
+            <li><a href="taches.html"><i data-lucide="check-square"></i> Tâches</a></li>
+            <li><a href="stats.html"><i data-lucide="line-chart"></i> Statistiques</a></li>
+            <li><a href="profil.html"><i data-lucide="user"></i> Profil</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main -->
+    <main class="main fade-in">
+
+        <!-- Header -->
+        <header class="header">
+            <button id="menuToggle" class="menu-btn">☰</button>
+            <h1>Votre Profil</h1>
+            <button id="themeToggle">🌙 Mode sombre</button>
+        </header>
+
+        <!-- PROFIL CARD FUTURISTE -->
+        <section class="profile-card">
+
+            <div class="profile-avatar">
+                <img src="https://i.pravatar.cc/180" alt="Avatar">
+            </div>
+
+            <h2 class="name">Nom de l'utilisateur</h2>
+            <p class="role">Membre — Productivité</p>
+
+            <div class="profile-stats">
+                <div>
+                    <h3>82%</h3>
+                    <p>Productivité</p>
+                </div>
+                <div>
+                    <h3>32h</h3>
+                    <p>Temps du mois</p>
+                </div>
+                <div>
+                    <h3>7/10</h3>
+                    <p>Objectifs</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFORMATIONS PERSONNELLES -->
+        <section class="profile-info card">
+            <h2>Informations personnelles</h2>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <label>Nom complet</label>
+                    <input class="input" type="text" value="Prenom Nom">
+                </div>
+
+                <div class="info-item">
+                    <label>Email</label>
+                    <input class="input" type="email" value="exemple@mail.com">
+                </div>
+
+                <div class="info-item">
+                    <label>Nom d'utilisateur</label>
+                    <input class="input" type="text" value="username123">
+                </div>
+
+                <div class="info-item">
+                    <label>Pays</label>
+                    <input class="input" type="text" value="France">
+                </div>
+            </div>
+
+            <button class="btn save-btn">💾 Enregistrer les modifications</button>
+        </section>
+
+        <!-- PRÉFÉRENCES -->
+        <section class="profile-preferences card">
+            <h2>Préférences du compte</h2>
+
+            <div class="preferences-list">
+                <div class="pref-item">
+                    <p>Activer les notifications</p>
+                    <input type="checkbox">
+                </div>
+
+                <div class="pref-item">
+                    <p>Mode sombre automatique</p>
+                    <input type="checkbox">
+                </div>
+
+                <div class="pref-item">
+                    <p>Recevoir rapports hebdomadaires</p>
+                    <input type="checkbox">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JS -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/sidebar.js"></script>
+
+    <!-- Icônes -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+
+</body>
+</html>

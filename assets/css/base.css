@@ -1,0 +1,43 @@
+/* ===========================
+    RESET + VARIABLES
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* 🌞 MODE CLAIR */
+:root {
+    --bg: #f3f4f6;
+    --text: #1f2937;
+    --card-bg: #ffffff;
+    --card-border: rgba(0,0,0,0.08);
+
+    --sidebar-bg: #1f2937;
+    --sidebar-text: #ffffff;
+
+    --primary: #4A90E2;
+    --primary-light: #6AB1FF;
+}
+
+/* 🌙 MODE SOMBRE */
+.dark {
+    --bg: #0d1117;
+    --text: #e2e8f0;
+    --card-bg: #161b22;
+    --card-border: rgba(255,255,255,0.07);
+
+    --sidebar-bg: #0b0f15;
+    --sidebar-text: #e5e7eb;
+
+    --primary: #60a5fa;
+    --primary-light: #93c5fd;
+}
